@@ -1,0 +1,68 @@
+{
+    "chave": "email",
+    "destino": "contatos-crm",
+    "existentes": [
+        "clara@exemplo.com"
+    ],
+    "mapeamento": {
+        "e_mail": "email",
+        "fone": "telefone",
+        "nascimento": "data_nascimento",
+        "nome_completo": "nome",
+        "saldo_conta": "saldo"
+    },
+    "obrigatorios": [
+        "nome",
+        "email"
+    ],
+    "registros": [
+        {
+            "cpf": "52998224725",
+            "e_mail": "ANA@Exemplo.com",
+            "fone": "+55 41 98765-4321",
+            "nascimento": "12/03/1990",
+            "nome_completo": "  ana   ribeiro ",
+            "saldo_conta": "1.234,56"
+        },
+        {
+            "e_mail": "bruno@exemplo.com",
+            "fone": "8134567890",
+            "nascimento": "1985-07-04",
+            "nome_completo": "Bruno Sales",
+            "saldo_conta": "89,90"
+        },
+        {
+            "e_mail": "clara@exemplo.com",
+            "fone": "91987651234",
+            "nome_completo": "Clara Nunes"
+        },
+        {
+            "cpf": "529.982.247-25",
+            "e_mail": "ana@exemplo.com",
+            "fone": "(41) 98765-4321",
+            "nascimento": "1990-03-12",
+            "nome_completo": "Ana Ribeiro",
+            "saldo_conta": 1234.56
+        },
+        {
+            "e_mail": "diego-sem-arroba",
+            "fone": "62987654321",
+            "nome_completo": "Diego Prado"
+        },
+        {
+            "e_mail": "elisa@exemplo.com",
+            "fone": "11912345678"
+        },
+        {
+            "cpf": "111.111.111-11",
+            "e_mail": "fabio@exemplo.com",
+            "nome_completo": "F\u00e1bio Melo"
+        },
+        {
+            "e_mail": "GABI@exemplo.com",
+            "nascimento": "30/11/1998",
+            "nome_completo": "gabi souza",
+            "saldo_conta": 250.0
+        }
+    ]
+}
